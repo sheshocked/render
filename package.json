@@ -1,0 +1,13 @@
+{
+  "name": "render-xhttp-relay",
+  "version": "1.0.0",
+  "description": "High-Performance Stealth Relay for Render.com",
+  "main": "server.js",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
